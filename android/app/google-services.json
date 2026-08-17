@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "517481924769",
+    "firebase_url": "https://bus-tracker-104ec-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "bus-tracker-104ec",
+    "storage_bucket": "bus-tracker-104ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517481924769:android:d67c97426f1397aa6fc8e0",
+        "android_client_info": {
+          "package_name": "com.example.bus_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxmGiei78yZGXAmuWTmqadhCmpql3VCjM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517481924769:android:5ed57c08422f4f2a6fc8e0",
+        "android_client_info": {
+          "package_name": "com.example.bustrackerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxmGiei78yZGXAmuWTmqadhCmpql3VCjM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

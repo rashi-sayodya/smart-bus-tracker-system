@@ -1,0 +1,31 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "bus-tracker-104ec",
+          "appId": "1:517481924769:android:5ed57c08422f4f2a6fc8e0",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "bus-tracker-104ec",
+          "configurations": {
+            "android": "1:517481924769:android:5ed57c08422f4f2a6fc8e0",
+            "ios": "1:517481924769:ios:bd4c9a809907625f6fc8e0",
+            "macos": "1:517481924769:ios:bd4c9a809907625f6fc8e0",
+            "web": "1:517481924769:web:36f52dd8129597326fc8e0",
+            "windows": "1:517481924769:web:5bd9ff7a4d0cc8c56fc8e0"
+          }
+        }
+      }
+    }
+  }
+}
